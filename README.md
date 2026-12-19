@@ -13,8 +13,10 @@
 ​Study Streak: Counts consecutive study days ending today or yesterday.
 ​Exam Countdown: Add and track upcoming exams with live days-remaining badges stored in localStorage.
 ​Smart Study Coach: Client-side, rule-based suggestions generated directly from the student's dashboard data (weakest subject, weekly gap pacing, and neglected subjects). No API key required.
+
+
+
 Screenshots
-​Add your screenshots to a screenshots/ folder and replace the paths below before submitting.
 ​Dashboard (Desktop):screenshots/Screenshot_20261219_210101_Chrome.jpg
 ​History & Filters: screenshots/Screenshot_20261219_210106_Chrome.jpg
 ​Mobile View: screenshots/Screenshot_20261219_210122_Chrome.jpg
